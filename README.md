@@ -1,2 +1,3 @@
 # Kaitale-elijah
-Am a serial entrepreneur 
+A young serial entrepreneur, born in Kigali Rwanda .
+Born on 25th December 2008 
