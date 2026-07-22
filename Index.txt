@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kaitale Elijah - Rwandan-born junior entrepreneur in AI and Robotics based in Jinja, Uganda. World-class chess player and Uganda National Mathematics Contest participant.">
+    <meta name="keywords" content="Kaitale Elijah, Kaitale Elijah Rwanda, Kaitale Elijah Uganda, AI entrepreneur, robotics, chess player Uganda, young entrepreneur Africa">
+    <title>Kaitale Elijah | AI & Robotics Entrepreneur</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;600&display=swap');
+        
+        :root {
+            --primary: #00d4ff;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+            background: linear-gradient(135deg, #0a0a0a, #1a1a2e);
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(rgba(0, 212, 255, 0.1), transparent);
+            text-align: center;
+            padding: 4rem 1rem 3rem;
+        }
+        
+        h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 3.5rem;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(90deg, #00d4ff, #ffffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .tagline {
+            font-size: 1.4rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+        
+        section {
+            margin-bottom: 3rem;
+            background: rgba(255,255,255,0.05);
+            padding: 2rem;
+            border-radius: 16px;
+            border: 1px solid rgba(0, 212, 255, 0.2);
+        }
+        
+        h2 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+        
+        .bio {
+            font-size: 1.15rem;
+        }
+        
+        .links {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 1.5rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            background: var(--primary);
+            color: #000;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 212, 255, 0.3);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #777;
+            font-size: 0.95rem;
+        }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2.8rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Kaitale Elijah</h1>
+        <p class="tagline">Junior AI & Robotics Entrepreneur</p>
+        <p>Rwandan by blood • Born in Kigali, 2008 • Based in Jinja, Uganda</p>
+    </header>
+
+    <div class="container">
+        <section>
+            <h2>About Me</h2>
+            <p class="bio">
+                I am Kaitale Elijah, a Rwandan-born young entrepreneur currently based in Jinja, Uganda. 
+                Passionate about AI and robotics, I run enterprises focused on these transformative technologies. 
+                I am also a world-class chess player and have participated in the Uganda National Mathematics Contest.
+            </p>
+        </section>
+
+        <section>
+            <h2>Achievements & Interests</h2>
+            <ul style="font-size:1.1rem; line-height:1.8; padding-left:1.5rem;">
+                <li>🚀 Junior entrepreneur in AI and Robotics</li>
+                <li>♟️ World-class chess player</li>
+                <li>📐 Participant, Uganda National Mathematics Contest</li>
+                <li>🌍 Rwandan heritage, Ugandan base</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Connect With Me</h2>
+            <div class="links">
+                <a href="https://x.com/ElijahKait6872" target="_blank" class="btn">X / Twitter</a>
+                <a href="https://www.instagram.com/kaitale_elijah?igsh=MWhqaTN1MDljdmpkOQ==" target="_blank" class="btn">Instagram</a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>Made with ❤️ by Grok • © Kaitale Elijah 2026</p>
+    </footer>
+</body>
+</html>
